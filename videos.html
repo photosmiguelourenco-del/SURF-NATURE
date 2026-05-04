@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <title>Vídeos - Surf & Nature</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Vídeos de surf e natureza">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <div class="container nav">
+        <div class="logo">
+            <div class="logo-image">🌊</div>
+            <div>SURF <span>&amp; NATURE</span></div>
+        </div>
+        <button class="nav-toggle" aria-label="Abrir menu">☰</button>
+        <nav class="nav-links">
+            <a href="index.html">Início</a>
+            <a href="fotografias.html">Fotografias</a>
+            <a href="videos.html" class="active">Vídeos</a>
+            <a href="sobre.html">Sobre Mim</a>
+            <a href="contactos.html">Contactos</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <!-- VÍDEOS -->
+    <section id="videos">
+        <div class="container">
+            <h2 class="section-title">Vídeos</h2>
+            <p class="section-subtitle">
+                Pequenos filmes que juntam som, ritmo e movimento. 
+                Ideal para campanhas, documentários curtos, perfis de atletas ou marcas ligadas ao mar.
+            </p>
+
+            <div class="video-grid" id="videoGrid">
+                <article class="video-card">
+                    <div class="video-thumb v1">
+                        <div class="video-overlay"></div>
+                        <div class="play-button">
+                            <div class="play-circle">
+                                <div class="play-icon"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="video-body">
+                        <h3 class="video-title">Wave Session – Winter Edit</h3>
+                        <p class="video-meta">4K • 3:21 • Documental de surf</p>
+                    </div>
+                </article>
+
+                <article class="video-card">
+                    <div class="video-thumb v2">
+                        <div class="video-overlay"></div>
+                        <div class="play-button">
+                            <div class="play-circle">
+                                <div class="play-icon"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="video-body">
+                        <h3 class="video-title">Power Turns – Action</h3>
+                        <p class="video-meta">4K • 2:47 • Surf action</p>
+                    </div>
+                </article>
+
+                <article class="video-card">
+                    <div class="video-thumb v3">
+                        <div class="video-overlay"></div>
+                        <div class="play-button">
+                            <div class="play-circle">
+                                <div class="play-icon"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="video-body">
+                        <h3 class="video-title">Dawn Patrol – Morning Session</h3>
+                        <p class="video-meta">4K • 2:15 • Surf lifestyle</p>
+                    </div>
+                </article>
+
+                <article class="video-card">
+                    <div class="video-thumb v4">
+                        <div class="video-overlay"></div>
+                        <div class="play-button">
+                            <div class="play-circle">
+                                <div class="play-icon"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="video-body">
+                        <h3 class="video-title">Sunset Sessions – Portugal</h3>
+                        <p class="video-meta">4K • 3:45 • Cinematic</p>
+                    </div>
+                </article>
+
+                <article class="video-card">
+                    <div class="video-thumb v5">
+                        <div class="video-overlay"></div>
+                        <div class="play-button">
+                            <div class="play-circle">
+                                <div class="play-icon"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="video-body">
+                        <h3 class="video-title">Air Time – Aerial Dreams</h3>
+                        <p class="video-meta">4K • 2:58 • Action surf</p>
+                    </div>
+                </article>
+
+                <article class="video-card">
+                    <div class="video-thumb v6">
+                        <div class="video-overlay"></div>
+                        <div class="play-button">
+                            <div class="play-circle">
+                                <div class="play-icon"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="video-body">
+                        <h3 class="video-title">Ocean Light – Golden Hour</h3>
+                        <p class="video-meta">4K • 4:12 • Nature documentary</p>
+                    </div>
+                </article>
+            </div>
+
+            <div class="load-more">
+                <button class="btn-outline" onclick="loadMoreVideos()">Carregar mais vídeos</button>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <div class="container footer-inner">
+        <div>© <span id="year"></span> Surf &amp; Nature. Todos os direitos reservados.</div>
+        <div class="footer-links">
+            <a href="index.html">Topo</a>
+            <a href="fotografias.html">Portfólio</a>
+            <a href="contactos.html">Agendar</a>
+        </div>
+    </div>
+</footer>
+
+<script src="js/main.js"></script>
+
+</body>
+</html>

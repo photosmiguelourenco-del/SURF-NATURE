@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <title>Fotografias - Surf & Nature</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Portfólio de fotografia de surf e natureza">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* ── Lightbox autónomo ── */
+        #lightbox {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(0,0,0,.92);
+            z-index: 9999;
+            align-items: center;
+            justify-content: center;
+        }
+        #lightbox.active { display: flex; }
+        #lightbox .lb-content {
+            position: relative;
+            max-width: 92vw;
+            max-height: 90vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        #lightbox img {
+            max-width: 90vw;
+            max-height: 85vh;
+            object-fit: contain;
+            border-radius: 6px;
+            display: block;
+        }
+        #lightbox .lb-close {
+            position: fixed;
+            top: 18px; right: 22px;
+            font-size: 2.2rem;
+            color: #fff;
+            background: none;
+            border: none;
+            cursor: pointer;
+            line-height: 1;
+            z-index: 10000;
+            opacity: .8;
+        }
+        #lightbox .lb-close:hover { opacity: 1; }
+        #lightbox .lb-nav {
+            position: fixed;
+            top: 50%;
+            transform: translateY(-50%);
+            font-size: 3rem;
+            color: #fff;
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 0 18px;
+            opacity: .7;
+            z-index: 10000;
+            user-select: none;
+        }
+        #lightbox .lb-nav:hover { opacity: 1; }
+        #lightbox .lb-prev { left: 8px; }
+        #lightbox .lb-next { right: 8px; }
+        #lightbox .lb-label {
+            position: fixed;
+            bottom: 18px;
+            left: 50%;
+            transform: translateX(-50%);
+            color: rgba(255,255,255,.75);
+            font-size: .85rem;
+            letter-spacing: .05em;
+            white-space: nowrap;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container nav">
+        <div class="logo">
+            <div class="logo-image">🌊</div>
+            <div>SURF <span>&amp; NATURE</span></div>
+        </div>
+        <button class="nav-toggle" aria-label="Abrir menu">☰</button>
+        <nav class="nav-links">
+            <a href="index.html">Início</a>
+            <a href="fotografias.html" class="active">Fotografias</a>
+            <a href="videos.html">Vídeos</a>
+            <a href="sobre.html">Sobre Mim</a>
+            <a href="contactos.html">Contactos</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <section id="fotografias">
+        <div class="container">
+            <h2 class="section-title">Fotografias</h2>
+            <p class="section-subtitle">
+                Seleção de projetos recentes focados em surf, natureza e viagens.
+                Cada imagem é pensada para contar uma história completa, do nascer ao pôr do sol.
+            </p>
+
+            <!-- ══════════════════════════════════════
+                 ANTES & DEPOIS
+                 Substitui os src de ba-before e ba-after
+            ══════════════════════════════════════ -->
+            <div class="ba-section-label">Antes &amp; Depois — Edição</div>
+
+            <div class="ba-grid">
+
+                <!-- BA 1 -->
+                <div class="ba-item">
+                    <div class="ba-wrapper" data-ba>
+                        <img class="ba-before" src="images/DSC06803-Editar_2.jpg" alt="Depois">
+                        <img class="ba-after"  src="images/DSC06803.JPEG"         alt="Antes">
+                        <div class="ba-handle"><div class="ba-handle-knob">◂▸</div></div>
+                        <div class="ba-tag ba-tag-before">Antes</div>
+                        <div class="ba-tag ba-tag-after">Depois</div>
+                    </div>
+                    <div class="ba-footer">
+                        <span class="ba-title">After Session</span>
+                        <span class="ba-hint"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>Arrasta para comparar</span>
+                    </div>
+                </div>
+
+                <!-- BA 2 -->
+                <div class="ba-item">
+                    <div class="ba-wrapper" data-ba>
+                        <img class="ba-before" src="images/DSC03183.jpg" alt="Antes">
+                        <img class="ba-after"  src="images/DSC03183.jpg" alt="Depois">
+                        <div class="ba-handle"><div class="ba-handle-knob">◂▸</div></div>
+                        <div class="ba-tag ba-tag-before">Antes</div>
+                        <div class="ba-tag ba-tag-after">Depois</div>
+                    </div>
+                    <div class="ba-footer">
+                        <span class="ba-title">Air Time</span>
+                        <span class="ba-hint"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>Arrasta para comparar</span>
+                    </div>
+                </div>
+
+                <!-- BA 3 -->
+                <div class="ba-item">
+                    <div class="ba-wrapper" data-ba>
+                        <img class="ba-before" src="images/DSC03283.jpg"   alt="Antes">
+                        <img class="ba-after"  src="images/DSC03283 2.jpg" alt="Depois">
+                        <div class="ba-handle"><div class="ba-handle-knob">◂▸</div></div>
+                        <div class="ba-tag ba-tag-before">Antes</div>
+                        <div class="ba-tag ba-tag-after">Depois</div>
+                    </div>
+                    <div class="ba-footer">
+                        <span class="ba-title">Golden Sunset</span>
+                        <span class="ba-hint"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>Arrasta para comparar</span>
+                    </div>
+                </div>
+
+                <!-- BA 4 -->
+                <div class="ba-item">
+                    <div class="ba-wrapper" data-ba>
+                        <img class="ba-before" src="images/DSC03260.jpg"   alt="Antes">
+                        <img class="ba-after"  src="images/DSC03260 2.jpg" alt="Depois">
+                        <div class="ba-handle"><div class="ba-handle-knob">◂▸</div></div>
+                        <div class="ba-tag ba-tag-before">Antes</div>
+                        <div class="ba-tag ba-tag-after">Depois</div>
+                    </div>
+                    <div class="ba-footer">
+                        <span class="ba-title">Beach Portrait</span>
+                        <span class="ba-hint"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>Arrasta para comparar</span>
+                    </div>
+                </div>
+
+                <!-- BA 5 -->
+                <div class="ba-item">
+                    <div class="ba-wrapper" data-ba>
+                        <img class="ba-before" src="images/IMG_1226.jpg" alt="Antes">
+                        <img class="ba-after"  src="images/IMG_1226.jpg" alt="Depois">
+                        <div class="ba-handle"><div class="ba-handle-knob">◂▸</div></div>
+                        <div class="ba-tag ba-tag-before">Antes</div>
+                        <div class="ba-tag ba-tag-after">Depois</div>
+                    </div>
+                    <div class="ba-footer">
+                        <span class="ba-title">Coastal Cliffs</span>
+                        <span class="ba-hint"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>Arrasta para comparar</span>
+                    </div>
+                </div>
+
+                <!-- BA 6 — substitui os src pelas tuas fotos -->
+                <div class="ba-item">
+                    <div class="ba-wrapper" data-ba>
+                        <img class="ba-before" src="images/FOTO_ANTES_6.jpg" alt="Antes">
+                        <img class="ba-after"  src="images/FOTO_DEPOIS_6.jpg" alt="Depois">
+                        <div class="ba-handle"><div class="ba-handle-knob">◂▸</div></div>
+                        <div class="ba-tag ba-tag-before">Antes</div>
+                        <div class="ba-tag ba-tag-after">Depois</div>
+                    </div>
+                    <div class="ba-footer">
+                        <span class="ba-title">Título aqui</span>
+                        <span class="ba-hint"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>Arrasta para comparar</span>
+                    </div>
+                </div>
+
+            </div><!-- /ba-grid -->
+
+            <div class="section-divider"><span>Galeria</span></div>
+
+            <!-- ══════════════════════════════════════
+                 GALERIA PRINCIPAL
+                 Cada gallery-item tem data-lightbox.
+                 O script lê o src e o label da própria
+                 imagem — não precisas de tocar em main.js.
+                 Basta substituir src, alt e gallery-label.
+            ══════════════════════════════════════ -->
+            <div class="gallery-grid" id="galleryGrid">
+
+                <!-- FOTO 1 — large -->
+                <div class="gallery-item large" data-lightbox>
+                    <img class="gallery-image" src="images/DSC06803-Editar.jpg" alt="Surfista saindo da água">
+                    <div class="gallery-label">After Session</div>
+                </div>
+
+                <!-- FOTO 2 -->
+                <div class="gallery-item" data-lightbox>
+                    <img class="gallery-image" src="images/DSC03183.jpg" alt="Aéreo de surf">
+                    <div class="gallery-label">Air Time</div>
+                </div>
+
+                <!-- FOTO 3 -->
+                <div class="gallery-item" data-lightbox>
+                    <img class="gallery-image" src="images/DSC03283.jpg" alt="Pôr do sol no mar">
+                    <div class="gallery-label">Golden Sunset</div>
+                </div>
+
+                <!-- FOTO 4 -->
+                <div class="gallery-item" data-lightbox>
+                    <img class="gallery-image" src="images/DSC03260.jpg" alt="Surfista na praia">
+                    <div class="gallery-label">Beach Portrait</div>
+                </div>
+
+                <!-- FOTO 5 -->
+                <div class="gallery-item" data-lightbox>
+                    <img class="gallery-image" src="images/IMG_1226.jpg" alt="Costa rochosa">
+                    <div class="gallery-label">Coastal Cliffs</div>
+                </div>
+
+                <!-- SLOT 6 — substitui src, alt e label -->
+                <div class="gallery-item" data-lightbox>
+                    <img class="gallery-image" src="images/GOPR0358.JPG" alt="Descrição da foto 6">
+                    <div class="gallery-label">Título 6</div>
+                </div>
+
+                <!-- SLOT 7 -->
+                <div class="gallery-item" data-lightbox>
+                    <img class="gallery-image" src="images/IMG_1392.jpg" alt="Descrição da foto 7">
+                    <div class="gallery-label">Título 7</div>
+                </div>
+
+                <!-- SLOT 8 — large -->
+                <div class="gallery-item large" data-lightbox>
+                    <img class="gallery-image" src="images/IMG_0776.jpg" alt="Descrição da foto 8">
+                    <div class="gallery-label">Título 8</div>
+                </div>
+
+                <!-- SLOT 9 -->
+                <div class="gallery-item" data-lightbox>
+                    <img class="gallery-image" src="images/IMG_1256.jpg" alt="Descrição da foto 9">
+                    <div class="gallery-label">Título 9</div>
+                </div>
+
+                <!-- SLOT 10 -->
+                <div class="gallery-item" data-lightbox>
+                    <img class="gallery-image" src="images/FOTO_10.jpg" alt="Descrição da foto 10">
+                    <div class="gallery-label">Título 10</div>
+                </div>
+
+                <!-- SLOT 11 -->
+                <div class="gallery-item" data-lightbox>
+                    <img class="gallery-image" src="images/FOTO_11.jpg" alt="Descrição da foto 11">
+                    <div class="gallery-label">Título 11</div>
+                </div>
+
+                <!-- SLOT 12 — large -->
+                <div class="gallery-item large" data-lightbox>
+                    <img class="gallery-image" src="images/FOTO_12.jpg" alt="Descrição da foto 12">
+                    <div class="gallery-label">Título 12</div>
+                </div>
+
+                <!-- SLOT 13 -->
+                <div class="gallery-item" data-lightbox>
+                    <img class="gallery-image" src="images/FOTO_13.jpg" alt="Descrição da foto 13">
+                    <div class="gallery-label">Título 13</div>
+                </div>
+
+                <!-- SLOT 14 -->
+                <div class="gallery-item" data-lightbox>
+                    <img class="gallery-image" src="images/FOTO_14.jpg" alt="Descrição da foto 14">
+                    <div class="gallery-label">Título 14</div>
+                </div>
+
+                <!-- SLOT 15 -->
+                <div class="gallery-item" data-lightbox>
+                    <img class="gallery-image" src="images/FOTO_15.jpg" alt="Descrição da foto 15">
+                    <div class="gallery-label">Título 15</div>
+                </div>
+
+            </div><!-- /gallery-grid -->
+
+            <div class="load-more">
+                <button class="btn-outline" onclick="loadMorePhotos()">Carregar mais fotografias</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── LIGHTBOX ── -->
+    <div id="lightbox">
+        <button class="lb-close" id="lbClose">×</button>
+        <div class="lb-content">
+            <button class="lb-nav lb-prev" id="lbPrev">‹</button>
+            <img id="lbImg" src="" alt="">
+            <button class="lb-nav lb-next" id="lbNext">›</button>
+        </div>
+        <div class="lb-label" id="lbLabel"></div>
+    </div>
+</main>
+
+<footer>
+    <div class="container footer-inner">
+        <div>© <span id="year"></span> Surf &amp; Nature. Todos os direitos reservados.</div>
+        <div class="footer-links">
+            <a href="index.html">Topo</a>
+            <a href="fotografias.html">Portfólio</a>
+            <a href="contactos.html">Agendar</a>
+        </div>
+    </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script>
+/* ══════════════════════════════════════════════════
+   LIGHTBOX AUTÓNOMO
+   Lê as imagens diretamente da galeria — não depende
+   de nenhum array no main.js.
+══════════════════════════════════════════════════ */
+(function () {
+    const lb      = document.getElementById('lightbox');
+    const lbImg   = document.getElementById('lbImg');
+    const lbLabel = document.getElementById('lbLabel');
+    const lbClose = document.getElementById('lbClose');
+    const lbPrev  = document.getElementById('lbPrev');
+    const lbNext  = document.getElementById('lbNext');
+
+    // Recolhe todos os items da galeria com [data-lightbox]
+    const items = Array.from(document.querySelectorAll('[data-lightbox]'));
+    let current = 0;
+
+    function show(index) {
+        current = (index + items.length) % items.length;
+        const img   = items[current].querySelector('.gallery-image');
+        const label = items[current].querySelector('.gallery-label');
+        lbImg.src           = img   ? img.src         : '';
+        lbImg.alt           = img   ? img.alt         : '';
+        lbLabel.textContent = label ? label.textContent : '';
+        lb.classList.add('active');
+        document.body.style.overflow = 'hidden';
+    }
+
+    function close() {
+        lb.classList.remove('active');
+        document.body.style.overflow = '';
+    }
+
+    // Clique em qualquer item da galeria
+    items.forEach(function(item, i) {
+        item.style.cursor = 'pointer';
+        item.addEventListener('click', function() { show(i); });
+    });
+
+    lbClose.addEventListener('click', close);
+    lbPrev.addEventListener('click',  function(e) { e.stopPropagation(); show(current - 1); });
+    lbNext.addEventListener('click',  function(e) { e.stopPropagation(); show(current + 1); });
+
+    // Fechar ao clicar no fundo escuro
+    lb.addEventListener('click', function(e) { if (e.target === lb) close(); });
+
+    // Teclado: seta esquerda, seta direita, Esc
+    document.addEventListener('keydown', function(e) {
+        if (!lb.classList.contains('active')) return;
+        if (e.key === 'ArrowLeft')  show(current - 1);
+        if (e.key === 'ArrowRight') show(current + 1);
+        if (e.key === 'Escape')     close();
+    });
+})();
+</script>
+
+</body>
+</html>
